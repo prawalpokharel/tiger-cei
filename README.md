@@ -40,8 +40,15 @@ for arm in ("betweenness", "degree", "cei"):
 
 ## Results
 
-See `notebooks/tiger_cei_demo.ipynb` and the project's plan PDF. The analysis plan in
-`PLAN.md` was committed before any experiment ran.
+Nine of TIGER's bundled graphs, the Motter-Lai and local-load-sharing models at r = 0.1, 0.2 and 0.5, and attack budgets of 0.2% to 5% of nodes (126 paired settings per model). Differences are in percentage points of nodes failed, with 95% CIs from a bootstrap over graphs. The analysis plan (`PLAN.md`) was committed before any run.
+
+- **Motter-Lai:** CEI's top nodes started slightly larger cascades than betweenness, +2.8 points (95% CI +0.5 to +5.7), mostly on oregon_1 and as_733. They were larger than degree, +4.2 points (95% CI +1.9 to +6.8), and larger than the better of NetShield and eigenvector, +5.2 points (95% CI +1.9 to +8.8).
+- **Which part helps:** CEI against its centrality part alone was +1.5 points (95% CI -0.2 to +3.6), a tie. Flow-edge entropy on its own did about as well as random attacks.
+- **Single nodes:** for the damage one node causes alone, CEI's rank correlation was 0.27 lower than betweenness's (95% CI 0.13 to 0.43).
+- **Local load sharing:** strong attacks collapse most of each graph, so it does not separate the rankings. CEI against betweenness was -1.2 points (95% CI -2.8 to +0.0).
+- **Novelty:** weighted centrality mixes (TOPSIS) and entropy centralities predate this score, and its governance term has no data in these graphs.
+
+See `notebooks/tiger_cei_demo.ipynb` and the project's plan PDF for the full tables.
 
 ## Citation
 
