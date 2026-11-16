@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiger-cei"
+version = "0.1.0"
+description = "Dependency-criticality (CEI) node rankings evaluated with TIGER's cascading-failure models"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Prawal Pokharel" }]
+requires-python = ">=3.10"
+dependencies = [
+    "graph-tiger>=0.8",
+    "networkx>=3.0",
+    "igraph>=0.11",
+    "numpy>=1.24",
+    "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
