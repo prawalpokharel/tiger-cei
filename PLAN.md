@@ -72,3 +72,9 @@ Ties are broken by node order after a seeded random relabelling.
 ## Cost
 
 Modal CPU containers, budget $5. A pilot of about 5% of the grid runs first and the rest is rescaled from it. Functions use 1 core and `max_containers` of 20 at most. Results are written as they stream in. The full run stops if the projected spend passes $4.
+
+## Amendment 1 (16 Nov 2026, 05:40 UTC, before any enron_email cascade result was seen)
+
+enron_email is dropped from the cascade sweep and the single-node pools, so the main analysis covers the other nine graphs. One igraph load on enron takes 107 s on one core (NetworkX: 7,792 s). The planned grid on enron is about 450 Motter-Lai cascades of roughly four loads each, which is about 50 core-hours and $3 or more. Spend at the time was $3.0 billed, with about $0.6 still queued. Running it would pass the plan's $4 stop line, and the budget rule is to cut work to fit the cap.
+
+enron_email is still in the load validation (relative error 2e-14 against NetworkX) and the ranking-runtime table. Three timing-pilot cascades on enron (betweenness, CEI and degree top 5%, r = 0.1, tie seed 1) were already queued. They are reported as a single descriptive setting and are not part of any contrast. The 10-minute rule in "Graphs" was not needed, because cost decides first.
