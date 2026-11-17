@@ -84,3 +84,7 @@ Note added after the pilot (16 Nov 2026, 06:00 UTC): the three 5%-budget pilot c
 ## Amendment 2 (16 Nov 2026, 06:05 UTC, after the three enron pilot cascades were seen)
 
 A reduced enron_email check is added and reported separately from the nine-graph contrasts. Settings: Motter-Lai at r = 0.2 (TIGER's default), all five budgets, every deterministic ranking with its three tie seeds, and 5 random seeds (not 20). The estimate is about 4 core-hours (about $0.25), which keeps projected spend under $4. The three pilot results were known when this was decided (5% budget, r = 0.1: CEI 24.5% failed, betweenness 23.2%, degree 22.1%), so this check is disclosed as decided after seeing them. Its results are reported whatever they show, and they do not enter the main analysis.
+
+## Edit note (17 Nov 2026)
+
+Before publishing, internal file paths, a workspace name and a personal note were removed from every version of this file. No design, setting or decision changed.
