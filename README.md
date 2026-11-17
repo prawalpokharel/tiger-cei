@@ -1,6 +1,6 @@
 # tiger-cei
 
-Dependency-criticality node rankings, evaluated with the cascading-failure models in
+Node rankings from the Centrality-Entropy Index (CEI), tested against the cascading-failure models in
 [TIGER](https://github.com/safreita1/TIGER) (Freitas et al., CIKM 2021).
 
 The ranking is the Centrality-Entropy Index (CEI) of Pokharel (FTC 2026):

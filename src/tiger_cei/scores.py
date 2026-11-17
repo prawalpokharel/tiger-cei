@@ -1,4 +1,4 @@
-"""Dependency-criticality node scores for an undirected NetworkX graph.
+"""Centrality-Entropy Index (CEI) node scores for an undirected NetworkX graph.
 
 The score is the Centrality-Entropy Index (CEI) of Pokharel (FTC 2026):
 

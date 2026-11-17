@@ -1,4 +1,4 @@
-"""Dependency-criticality (CEI) rankings evaluated with TIGER's cascading-failure models."""
+"""Centrality-Entropy Index (CEI) node rankings tested against TIGER's cascading-failure models."""
 
 from tiger_cei.cascade import SeededCascade
 from tiger_cei.rankings import ARMS, SCORE_ARMS, scores, shuffled, top_k
