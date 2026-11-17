@@ -1,0 +1,6 @@
+{
+ "repeated": 60,
+ "identical_failed_count": 60,
+ "pairs_on_different_cpu_type": 27,
+ "identical_across_cpu_type": 27
+}
