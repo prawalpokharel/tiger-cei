@@ -46,13 +46,14 @@ Nine of TIGER's bundled graphs, the Motter-Lai and local-load-sharing models at 
 - **Which part helps:** CEI against its centrality part alone was +1.5 points (95% CI -0.2 to +3.6), a tie. Flow-edge entropy on its own did about as well as random attacks.
 - **Single nodes:** for the damage one node causes alone, CEI's rank correlation was 0.27 lower than betweenness's (95% CI 0.13 to 0.43).
 - **Local load sharing:** strong attacks collapse most of each graph, so it does not separate the rankings. CEI against betweenness was -1.2 points (95% CI -2.8 to +0.0).
+- **enron_email**, run on a reduced grid and reported separately: CEI was ahead of betweenness in 5 of 5 budgets, by 1.5 points on average.
 - **Novelty:** weighted centrality mixes (TOPSIS) and entropy centralities predate this score, and its governance term has no data in these graphs.
 
-See `notebooks/tiger_cei_demo.ipynb` and the project's plan PDF for the full tables.
+The tables behind these numbers are in `results/` (see `results/README.md`), and `python experiments/analyze.py` rebuilds them from `results/raw/`. `notebooks/tiger_cei_demo.ipynb` runs the comparison on one graph.
 
 ## Citation
 
-If you use the score, please cite the CEI paper (Pokharel, Future Technologies Conference 2026) and TIGER:
+If you use the score, please cite the CEI papers (Pokharel, Future Technologies Conference 2026; code at https://github.com/prawalpokharel/Centrality-Entropy-Index-FTC-2026) and TIGER:
 
 > Scott Freitas, Diyi Yang, Srijan Kumar, Hanghang Tong and Duen Horng Chau. Evaluating Graph Vulnerability and Robustness using TIGER. CIKM Resource Track, 2021.
 
