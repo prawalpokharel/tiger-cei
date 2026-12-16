@@ -57,6 +57,10 @@ If you use the score, please cite the CEI papers (Pokharel, Future Technologies 
 
 > Scott Freitas, Diyi Yang, Srijan Kumar, Hanghang Tong and Duen Horng Chau. Evaluating Graph Vulnerability and Robustness using TIGER. CIKM Resource Track, 2021.
 
+## Contributing
+
+Contributions are welcome: bug reports, results from your own system, and pull requests. See [CONTRIBUTING.md](CONTRIBUTING.md) and the issues labelled [`good first issue`](https://github.com/prawalpokharel/tiger-cei/labels/good%20first%20issue). I review pull requests within a few days.
+
 ## Licence
 
 MIT, the same as TIGER.
