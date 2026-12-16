@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "tiger-cei: CEI node rankings tested with TIGER's cascading-failure models"
+type: software
+authors:
+  - family-names: Pokharel
+    given-names: Prawal
+    orcid: https://orcid.org/0009-0009-6997-6160
+repository-code: https://github.com/prawalpokharel/tiger-cei
+license: MIT
